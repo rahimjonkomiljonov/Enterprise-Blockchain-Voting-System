@@ -432,10 +432,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👤 Author
 
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your Name](https://linkedin.com/in/yourname)
-- Email: your.email@example.com
+**Rahimjon Komiljonov**
+- GitHub: [@rahimjonkomiljonov](https://github.com/rahimjonkomiljonov)
+- LinkedIn: [Rahimjon Komiljonov](https://linkedin.com/in/rahimjon-komiljonov)
+- Email: rahimjon4753@gmail.com
 
 ## 🙏 Acknowledgments
 
@@ -447,7 +447,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Support
 
 For support, please:
-1. Check the [Issues](https://github.com/yourusername/enterprise-voting-system/issues) page
+1. Check the [Issues](https://github.com/rahimjonkomiljonov/enterprise-voting-system/issues) page
 2. Create a new issue with detailed description
 3. Contact via email for urgent matters
 

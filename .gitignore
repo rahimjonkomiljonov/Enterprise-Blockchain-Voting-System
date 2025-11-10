@@ -1,0 +1,56 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+.python-version
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/**/*secrets*
+
+# Local databases and data files
+*.db
+*.sqlite
+*.sqlite3
+voting_system.db
+data/
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# Coverage and reports
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# IDE/editor
+.idea/
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Notebooks
+.ipynb_checkpoints/
+
+

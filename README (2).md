@@ -56,7 +56,7 @@ A production-grade, blockchain-verified voting platform built with Python, Strea
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/rahimjonkomiljonov/enterprise-voting-system.git
+git clone https://github.com/rahimjonkomiljonov/Enterprise-Blockchain-Voting-System.git
 cd enterprise-voting-system
 ```
 
